@@ -28,6 +28,8 @@ def main():
 <language>zh-CN</language>
 <description>每天早上 10 分钟：全球与中国经济要点、国外投行观点、一个指标讲透、AI 发展。</description>
 <itunes:author>Vela + Alex</itunes:author>
+<itunes:image href="{BASE}/cover.jpg"/>
+<image><url>{BASE}/cover.jpg</url><title>全球经济与AI晨报</title><link>{BASE}/feed.rss</link></image>
 {chr(10).join(items)}
 </channel>
 </rss>
