@@ -24,7 +24,7 @@ def main():
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
 <channel>
 <title>全球经济与AI晨报</title>
-<link>{BASE}/feed.xml</link>
+<link>{BASE}/feed.rss</link>
 <language>zh-CN</language>
 <description>每天早上 10 分钟：全球与中国经济要点、国外投行观点、一个指标讲透、AI 发展。</description>
 <itunes:author>Vela + Alex</itunes:author>
@@ -32,8 +32,8 @@ def main():
 </channel>
 </rss>
 """
-    open(os.path.join(HERE, "feed.xml"), "w", encoding="utf-8").write(feed)
-    print(f"feed.xml: {len(eps)} episodes")
+    open(os.path.join(HERE, "feed.rss"), "w", encoding="utf-8").write(feed)
+    print(f"feed.rss: {len(eps)} episodes")
 
 if __name__ == "__main__":
     main()
